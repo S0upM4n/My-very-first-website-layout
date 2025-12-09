@@ -1,0 +1,1152 @@
+
+header{
+    background-color:  black;
+    height: 7vh;
+    width: 100vw;
+    display:flex;
+    position: fixed;
+    top:0px;
+    align-items: center;
+    justify-content: baseline;
+    z-index: 999;
+
+}
+.head1{
+    height: 6vh;
+    width: 50vw;
+    display: flex;
+    background-color: black;
+    justify-content: end;
+}.semihead1{
+        height: 6vh;
+        width: 40vw;
+        background-color: black;
+        display: flex;
+        margin-left: 5vw;
+        gap: 30px;
+        justify-content: baseline;
+        align-items: center;
+}.sh2{
+      height: 6vh;
+        width: 40vw;
+        background-color: black;
+        display: flex;
+        align-self: flex-end;
+        justify-content: center;
+    margin-left: 12vw;
+        gap: 23px;
+        align-items: center;
+}
+.logo{
+    width: 15vw;
+    height: 3vw;
+    background-image: url(Logo.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    top: 0.4vw;
+    left: 2vw;
+
+
+}
+.h1{
+    opacity: 1;
+    height: 3vh;
+    width: 7vw;
+    background-color: black;
+    margin-left: 3vh ;
+}.bt1{
+    height: 3vw;
+    width: 5vw;
+    background-color: black;
+    border: 2px whitesmoke solid;
+    border-radius: 2px;
+    position: relative;
+    top: -5px;
+    left:  -7px;
+}.bt1:hover{
+    background-color: blueviolet;
+}
+.p1{
+    font-family: "Inter", sans-serif;
+  font-size: 1.2vw;
+  font-weight: 700;
+  font-style: normal;
+  position: absolute;
+  top:2vh;
+  color: white;
+}.p2{
+    font-family: "Inter", sans-serif;
+font-size: 1vw;
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  top:2.1vh;
+  color: white;
+  margin-top: 0.2vw;
+}
+#p3{
+    font-weight: 600;
+}#p4{
+    margin-left: 25px;
+    color: gray;
+}#p5{
+        color: gray;
+}.form1{
+    width: 15vw;height: 3vw;margin-bottom: 0.6vw;
+}.whitesmoke{
+    color: whitesmoke;
+    font-family: "Inter", sans-serif;
+}
+.h2{
+    height: 3vh;
+    width: 4vw;
+    background-color: black;
+
+}
+.paibanner{
+     width: 100vw;
+    height: 35vw ;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+.banner{
+    width: 100vw;
+    height:30vw ;
+    background-image: url(Banner1.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    top: -2vw;
+}
+
+.head2{
+    margin: auto;
+    width: 90vw;
+    height: 13vw;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+}
+.nome{
+    font-family: 'Inter', sans-serif;font-size: 1.5vw;color: aliceblue;padding-top:0.5vw ;z-index: 9999;text-align: center; 
+}.subtitulop{
+font-family: 'Inter', sans-serif; font-size: 1.3vw;font-weight: 500;padding: 1vw;
+}.subdescp{
+    color: black; font-size: 1vw; font-family:'Inter', sans-serif ;padding: 1vw;
+}.divrel{
+    position: relative;top: -1.7vw;
+}.preço{
+    font-weight: 700; padding: 1vw; font-size: 1.3vw;    color:rgba(4, 5, 4, 0.788);font-family: 'Inter', sans-serif; margin-bottom:-50px ;
+}.bt2p{
+    color: aliceblue;padding-left: 0.2vw;font-family:'Inter', sans-serif ;font-weight: 300;font-size: 1.5vw;
+}.mama{
+    width: 100vw; height:3vw; background-color: black;align-self: flex-end;
+}.child{
+    font-family: 'Inter', sans-serif;;text-align: center;font-size: 2.4vw;color: aliceblue
+}.flower{
+    font-family: 'Inter', sans-serif; font-size: 1.5vw;color: #DAF001;font-weight: 500;
+}.nword{
+    font-family: 'Inter', sans-serif; font-size: 1.2vw;color: gray
+}#ni{
+    font-size: 1.1vw;
+}.g1c{
+    font-family:'Inter', sans-serif; font-size: 1.5vw;text-align: center;font-weight: 400;
+}.style{
+    width: 30vw;border: black 2px solid; height: 3vw;position: relative;top: 1vw;left: 8vw;
+}#btid{
+    position: relative;top: 1.3vw;left: 6.7vw;height: 3.2vw
+}.almost{
+    color: aliceblue;padding-left: 0.2vw;font-family:'Inter', sans-serif ;font-weight: 300;font-size: 1.5vw;
+}.there{
+    font:'Inter', sans-serif;font-size: 1vw;color:white; text-align: center;
+}
+#siz1{
+    font-size: 2.3vw;
+    color:rgba(4, 5, 4, 0.788);
+    font-weight: 500;
+}
+.cl1{
+    width: 13vw;
+    height: 13vw;
+    background-image: url(Categoriacamiseta.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    z-index: 1;
+    
+}
+.cl2{
+    width: 13vw;
+    height: 13vw;
+    background-image: url(CategoriaBolsa.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    
+}.cl3{
+    width: 13vw;
+    height: 13vw;
+    background-image: url(CategoriaCalçados.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    
+}.cl4{
+    width: 13vw;
+    height: 13vw;
+    background-image: url(Categoriacalça.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    
+}
+.cl5{
+    width: 13vw;
+    height: 13vw;
+    background-image: url(Categoriacasacos.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    
+}
+.cl6{
+    width: 13vw;
+    height: 13vw;
+    background-image: url( Categoriaóculos.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+}
+.cl1:hover{
+    transform: scale(1.2);
+}.cl2:hover{
+    transform: scale(1.2);
+}.cl3:hover{
+    transform: scale(1.2);
+}.cl4:hover{
+    transform: scale(1.2);
+}.cl5:hover{
+    transform: scale(1.2);
+}.cl6:hover{
+    transform: scale(1.2);
+}
+input::placeholder {
+  color: grey;      
+  font-size: 14px;   
+  font-family: 'Inter', sans-serif;
+  opacity: 1;    
+  padding-left: 20px;   
+}
+.desc1{
+    width: 13vw;
+    height: 3vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -13vw;
+}
+.cl1:hover ~.desc1{
+    transform: scale(1.2);
+}
+.desc2{
+    width: 13vw;
+    height: 3vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -13vw;
+}
+.cl2:hover ~ .desc2{
+    transform: scale(1.2);
+}
+.desc3{
+    width: 13vw;
+    height: 3vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -13vw;
+}
+.cl3:hover~.desc3{
+    transform: scale(1.2);
+}
+.desc4{
+    width: 13vw;
+    height: 3vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -13vw;
+}
+.cl4:hover ~ .desc4{
+    transform: scale(1.2);
+}
+.desc5{
+    width: 13vw;
+    height: 3vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -13vw;
+}
+.cl5:hover ~ .desc5{
+    transform: scale(1.2);
+}.desc6{
+    width: 13vw;
+    height: 3vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -13vw;
+}
+.cl6:hover ~ .desc6{
+    transform: scale(1.2);
+}
+
+
+.sec2{
+    width: 90vw;
+    height: 100vw;
+    background-color: white;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3vw;
+    
+}.subsec1{
+    width: 28vw;
+    height: 50vw;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border: 3px solid whitesmoke;
+    overflow: hidden;
+}.subsecimg{
+    width: 28vw;
+    height:34vw ;
+    background-color: white;
+    
+}.subsecdesc{
+    width: 28vw;
+    height: 15vw;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+
+}.subtit{
+    width: 28vw;
+    height: 3vw;
+    background-color: white;
+}.subdesc{
+    width: 28vw;
+    height: 6vw;
+    background-color: white;
+}
+.subvalue{
+    width: 28vw;
+    height: 2vw;
+    background-color: white;
+}
+#img1{
+    background-image: url(Camiseta.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#img2{
+    background-image: url(Calça.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#img3{
+    background-image: url(Tenis.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#img4{
+    background-image: url(Jaqueta.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#img5{
+    background-image: url(óculos.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#img6{
+    background-image: url(Bolsa.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.bt2{
+    width: 7vw;
+    height: 3.2vw;
+    background-color: #9353FF;
+    margin-left: 1vw;
+    border-radius: 2px;
+    transition: transform 0.2s;
+    border: white 2px solid;
+    overflow: hidden;
+}.bt2:hover{
+    transform: scale(1.1);
+    background-color: rgb(112, 7, 160);
+}
+
+.sec3{
+    width: 100vw;
+    height: 25vw;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 3vw;
+}
+.textA{
+    width: 100vw;
+    height: 9vw;
+    background-color: black;
+    display: flex;
+    margin-bottom: 2vw;
+}.placeholder{
+    width: 100vw;
+    height: 12vw;
+    background-color: black;
+    margin-bottom: 3vw;
+    display: flex;
+    justify-content: space-evenly;
+}.subplaceholder{
+    width: 25vw;
+    height: 12vw;
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+}
+
+
+
+
+
+
+
+ 
+.imagem1{
+    width: 9vw;
+    height: 9vw;
+    background-image: url(x-diamond.png) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    left:1vw;
+    top: 2vw;
+
+}.imagem2{
+    width: 9vw;
+    height: 9vw;
+    background-image: url(arrow-repeat.png) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    POSITION:relative;
+    top:2vw
+}.imagem3{
+    width: 9vw;
+    height: 9vw;
+    background-image: url(flower1.png) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    top:2vw
+
+
+}.texting{
+  display: flex;
+  width: 13vw;
+  height: 9vw;
+  background-color: black;
+  position: relative;
+  top: 2vw;
+  left: 2vw;
+  flex-direction: column;
+
+  gap: 2vw;
+}
+.subtexting1{
+width: 13vw;
+height: 3vw;
+background-color: black;
+}
+.subtexting2{
+width: 13vw;
+height: 5vw;
+
+
+} 
+.gendiv{
+    width: 50vw;
+    height: 15vw;
+    background-color: white;
+    border: solid 3px black;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 9999;
+    overflow: hidden;
+}
+.g1{
+    width: 50vw;
+    height: 5vw;
+    background-color: white;
+    z-index: 1;
+
+}
+.g2{
+    width: 50vw;
+    height: 5vw;
+    background-color:white; 
+}
+.ULTIMO{
+    width: 100vw;
+    height: 3vw;
+    background-color: black;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.h1m{
+    width: 15vw;
+    height: 2.2vw;
+}
+.h2m{
+  text-align: center; 
+  font-family: 'Inter', sans-serif;font-size: 2.3vw;  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*media query from now on*/
+@media screen and (max-width:768px){
+    .logo{
+    width: 20vw;
+    height: 4vw;
+    background-image: url(Logotablet.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    top: 13px;
+    left: -19vw;
+    z-index: 9999;
+    }body{
+        background-color: white;
+    }
+    .banner{
+        background-image: url(Banner1Tablet.png);
+        height: 55vw;
+        width: 100vw;
+        background-size: 100% 100%;
+        
+    }.semihead1{
+        position: relative;
+        left: -160px;
+        top: vw;
+        width: 1vw;
+        gap: 70px;
+    }.p2{
+        font-size: 2vw;
+    }.paibanner{
+        height: 60vw;
+    }.bt1{
+    height: 5vw;
+    width: 8vw;
+    background-color: black;
+    border: 2px whitesmoke solid;
+    border-radius: 2px;
+    position: relative;
+    top: -3px;
+    left:  -15px;
+    }.form1{
+        width: 18vw;height: 5vw;margin-bottom: 0.6vw;margin-left: -2vw;
+    }#siz1{
+        font-size: 4vw;
+    }
+    input::placeholder {
+  color: grey;      
+  font-size: 14px;   
+  font-family: 'Inter', sans-serif;
+  opacity: 1;    
+  padding-left: 10px;   
+}.head2{
+    margin: auto;
+    width: 90vw;
+    height: 65vw;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    row-gap: 80px;
+}
+.cl1{
+    width: 26vw;
+    height: 26vw;
+    background-image: url(Categoriacamiseta.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    z-index: 1;
+    
+}
+.cl2{
+    width: 26vw;
+    height: 26vw;
+    background-image: url(CategoriaBolsa.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    
+}.cl3{
+    width: 26vw;
+    height: 26vw;
+    background-image: url(CategoriaCalçados.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    
+}.cl4{
+    width: 26vw;
+    height: 26vw;
+    background-image: url(Categoriacalça.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    
+}
+.cl5{
+    width: 26vw;
+    height: 26vw;
+    background-image: url(Categoriacasacos.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    
+}
+.cl6{
+    width: 26vw;
+    height: 26vw;
+    background-image: url( Categoriaóculos.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+}.desc1{
+    width: 26vw;
+    height: 6vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -26vw;
+}.desc2{
+    width: 26vw;
+    height: 6vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -26vw;
+}.desc3{
+    width: 26vw;
+    height: 6vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -26vw;
+}.desc4{
+    width: 26vw;
+    height: 6vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -26vw;
+}.desc5{
+    width: 26vw;
+    height: 6vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -26vw;
+}.desc6{
+    width: 26vw;
+    height: 6vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -26vw;
+}.nome{
+    font-size: 3vw;
+}.sec2{
+    height: 230vw ;
+    gap:60px;
+    display: flex;
+    flex-direction: row;
+    margin-left: 45px;
+}.subsec1{
+    height: 75vw;
+    width: 40vw;
+    overflow: hidden;
+}.subsecimg{
+    width: 39.5vw;
+    height:50vw ;
+    background-color: white; 
+    position: relative;
+    top: -2vw;
+}.subtitulop{
+    font-family: 'Inter', sans-serif; 
+    font-size: 2.6vw;
+    font-weight: 500;
+    padding: 1vw;
+    position: relative;
+    top:-45px
+}.subdescp{
+    color: black; 
+    font-size: 1.55vw; 
+    font-family:'Inter', sans-serif ;
+    padding: 0.9vw;
+    width: 41vw;
+    position: relative;
+    top:-25px;
+    font-weight: 300;
+}.preço{
+    font-weight: 700; 
+    padding: 1vw; 
+    font-size: 2.3vw;    
+    color:rgba(4, 5, 4, 0.788);
+    font-family: 'Inter', sans-serif; 
+    position: relative;
+    top:-15px;
+}.bt2p{
+    color: aliceblue;
+    padding-left: 0.2vw;
+    font-family:'Inter', sans-serif ;
+    font-weight: 300;
+    font-size: 2vw;
+}.bt2{
+    width: 14vw;
+    height: 6vw;
+    margin-left: 1vw;
+    border-radius: 2px;
+    transition: transform 0.2s;
+    border: white 2px solid;
+    overflow: hidden;
+}.sec3{
+    height: 60vw;
+}.child{
+    font-size: 4.3vw;
+}.placeholder{
+    flex-direction: column;
+    align-items: center;
+    height: 50vw;
+    justify-content: space-around;
+}.imagem1{
+    left: -30px;
+}.imagem2{
+    left: -28px;
+
+}.imagem3{
+    left: -26px;
+
+}
+.flower{
+    font-size: 2.3vw;
+    width: 30vw;
+}.nword{
+    font-size: 1.9vw;
+    width: 20vw;
+}#ni{
+     font-size: 1.9vw;
+     width: 25vw;
+}.gendiv{
+    width: 90vw;
+    height: 25vw;
+}.g2{
+    align-self: center;
+}.g1{
+    align-self: center;
+}.g1c{
+    font-size: 2.4vw;
+        width: 90vw;
+        position: relative;
+        left:-150px;
+        top: -20px;
+}.style{
+    width: 50vw;
+    height: 5vw;
+    border: 0.1vw solid black;
+    margin-left: -90px;
+}#btid{
+    height: 5vw;
+    border: 0.1vw solid white;
+    margin-left: 303px;
+    position: relative;
+    top: -30px;
+}.almost{
+    font-size: 2.4vw;
+}.there{
+    font-size: 2vw;
+}
+.ULTIMO{
+    height:7vw;
+}
+
+}
+
+
+@media screen and (max-width:375px){
+    .logo{
+    width: 40vw;
+    height: 7vw;
+    background-image: url(Logotablet.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    top: 13px;
+    left: -3vw;
+    z-index: 9999;
+    }body{
+        background-color: white;
+    }.whitesmoke{
+        display:none
+    }
+    .banner{
+        background-image: url(Banner1Mobile.png);
+        height: 100vw;
+        width: 100vw;
+        background-size: 100% 100%;
+        
+    }.semihead1{
+        position: relative;
+        left: -160px;
+        top: vw;
+        width: 1vw;
+        gap: 70px;
+        display: none;
+    }.p2{
+        font-size: 2vw;
+    }.paibanner{
+        height: 120vw;
+    }.bt1{
+    height: 10vw;
+    width: 15vw;
+    background-color: black;
+    background-image: url(troll.png.jpg);
+    background-size: cover;
+    background-position: 0px;
+    border: 0.03vw whitesmoke solid;
+    border-radius: 2px;
+    position: relative;
+    top: -3px;
+    left:  -10px;
+    }.form1{
+        width: 18vw;height: 5vw;margin-bottom: 0.6vw; display: none;
+    }#siz1{
+        font-size: 8vw;
+    }
+    input::placeholder {
+  color: grey;      
+  font-size: 14px;   
+  font-family: 'Inter', sans-serif;
+  opacity: 1;    
+  padding-left: 10px;   
+}.head2{
+    margin: auto;
+    width: 90vw;
+    height: 150vw;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    row-gap: 60px;
+}
+.cl1{
+    width: 40vw;
+    height: 40vw;
+    background-image: url(Categoriacamiseta.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    z-index: 1;
+    
+}
+.cl2{
+    width: 40vw;
+    height: 40vw;
+    background-image: url(CategoriaBolsa.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    
+}.cl3{
+    width: 40vw;
+    height: 40vw;
+    background-image: url(CategoriaCalçados.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    
+}.cl4{
+    width: 40vw;
+    height: 40vw;
+    background-image: url(Categoriacalça.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    
+}
+.cl5{
+    width: 40vw;
+    height: 40vw;
+    background-image: url(Categoriacasacos.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+    
+}
+.cl6{
+    width: 40vw;
+    height: 40vw;
+    background-image: url( Categoriaóculos.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: transform .2s;
+}.desc1{
+    width: 40vw;
+    height: 10vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -40vw;
+}.desc2{
+    width: 40vw;
+    height: 10vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -40vw;
+}.desc3{
+    width: 40vw;
+    height: 10vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -40vw;
+}.desc4{
+    width: 40vw;
+    height: 10vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -40vw;
+}.desc5{
+    width: 40vw;
+    height: 10vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -40vw;
+}.desc6{
+    width: 40vw;
+    height: 10vw;
+    background-color: black;
+    transition: transform .2s;
+    position: relative;
+    bottom:  -40vw;
+}.nome{
+    font-size: 5vw;
+    padding-top: 5px;
+}.sec2{
+    height: 940vw ;
+
+    display: flex;
+    flex-direction: column;
+    margin-left: 37px;
+    justify-content: space-between;
+}.subsec1{
+    height: 140vw;
+    width: 80vw;
+    overflow: hidden;
+}.subsecimg{
+    width: 80vw;
+    height:95vw ;
+    background-color: white; 
+    position: relative;
+    top: -6.7vw;
+}.subtitulop{
+    font-family: 'Inter', sans-serif; 
+    font-size: 3.7vw;
+    font-weight: 500;
+    width: 50vw;
+    padding: 1vw;
+    position: relative;
+    top:-65px;
+    left: 10px;
+}.subdescp{
+    color: black; 
+    font-size: 3.2vw; 
+    font-family:'Inter', sans-serif ;
+    padding: 0.9vw;
+    width: 75vw;
+    position: relative;
+    top:-50px;
+    font-weight: 300;
+    left: 10px;
+}.preço{
+    font-weight: 800; 
+    padding: 1vw; 
+    font-size: 4.5vw;    
+    color:rgba(4, 5, 4, 0.788);
+    font-family: 'Inter', sans-serif; 
+    position: relative;
+    left: 10px;
+    top:-20px;
+}.bt2p{
+    color: aliceblue;
+
+    font-family:'Inter', sans-serif ;
+    font-weight: 300;
+    font-size: 4.3vw;
+    width: 20vw;
+    position: relative;
+    left:-10px;
+    top: -10px;
+}.divrel{
+
+}.bt2{
+    width: 24vw;
+    height: auto;
+    padding: 1rem;
+    border-radius: 2px;
+    transition: transform 0.2s;
+    border: white 2px solid;
+    overflow: hidden;
+    margin-left:10px;
+    margin-top: 5px;
+}.sec3{
+    height: 115vw;
+}.child{
+    font-size: 6vw;
+}.subplaceholder{
+    height: 100vw;
+    width: 60vw;
+
+}.placeholder{
+    flex-direction: column;
+    align-items: center;
+    height: 90vw;
+    justify-content: space-around;
+    position: relative;
+    top: 10vw;
+}.imagem1{
+    left: -50px;
+    top: 20px;
+    width: 16vw;
+    height: 16vw;
+    background-position: center;
+    transform: scaley(2,1);
+    background-image: url(Diam_mob.png);
+}.imagem2{
+    left: -50px;
+    width: 16vw;
+        top: 20px;
+    height: 16vw;
+    background-position: center;
+    transform: scaley(2,1);
+
+
+}.imagem3{
+    left: -50px;
+    width: 16vw;
+        top: 20px;
+    height: 16vw;
+    background-position: center;
+    transform: scaley(2,1);
+}
+.flower{
+    font-size: 4.5vw;
+    width: 70vw;
+    position: relative;
+    left:-30px;
+    top: 10px;
+
+
+}.nword{
+    font-size: 4vw;
+    width: 50vw;
+    position: relative;
+    top: 25px;
+    color: white;
+    left:  -30px;
+    font-weight: 300;
+}#ni{
+    font-size: 4vw;
+    width: 50vw;
+}.gendiv{
+    width: 90vw;
+    height: 50vw;
+    border: 0.1vw black solid;
+}.g2{
+    align-self: center;
+}.g1{
+    align-self: center;
+}.g1c{
+    font-size: 4vw;
+        width: 80vw;
+        position: relative;
+        left:-55px;
+        top: -35px;
+        font-weight: 400;
+}.style{
+    width: 60vw;
+    height: 11vw;
+    border: 0.1px solid black;
+    margin-left: -90px;
+    margin-top: 10px;
+}#btid{
+    height: 12vw;
+    border: 0.1vw solid white;
+    margin-left: 140px;
+    position: relative;
+    top: -45px;
+
+}.almost{
+    font-size: 5vw;
+    position: relative;
+    top: -5px;
+}.there{
+    font-size: 3.3vw;
+    width: 80vw;
+    position: relative;
+    left: 30px;
+    bottom: 5px;
+}
+.ULTIMO{
+    height:14vw;
+}
+
+}
